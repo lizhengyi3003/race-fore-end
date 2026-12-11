@@ -1,3 +1,6 @@
+> **版本定位：历史竞赛版本。** 后续维护入口为 [race2-fore-end](https://github.com/lizhengyi3003/race2-fore-end) 与 [race2-back-end](https://github.com/lizhengyi3003/race2-back-end)。本仓保留历史实现与资料。
+> 线上入口为 `assess.feichuan.ltd`；Cloudflare Worker 沿用 `race-fore-end` 名称，不能根据 Worker 名称推断它由旧仓库发布。2026-12-12 盘点未取得线上静态资产对应的源码 SHA，当前 main 不等同于已部署版本。
+
 # 涉农信贷风控系统 · 竞赛前端（fore-end）
 
 > 挑战杯创业计划竞赛（东北振兴产业升级专项赛）· 数智赋能产业组
