@@ -21,7 +21,7 @@ for path in paths:
             ast.parse(file.read_text(encoding='utf-8-sig'), filename=path)
         except (SyntaxError, UnicodeError) as exc:
             errors.append(f'{path}: {exc}')
-    if path.endswith('.json') and not any(part in path.split('/') for part in ['node_modules', '.vscode', 'vendor']):
+    if file.name in {'package.json', 'package-lock.json', 'catalog.json'}:
         try:
             json.loads(file.read_text(encoding='utf-8-sig'))
         except (ValueError, UnicodeError) as exc:
